@@ -849,6 +849,95 @@ subscription-info i {
     border-color: #B8860B;
 }
 
+/* Kobo Sync Section */
+#kobo-sync {
+    background: var(--bg-secondary);
+}
+
+.new-badge {
+    display: inline-block;
+    padding: 0.35rem 1rem;
+    margin-bottom: 1rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.03rem;
+    color: var(--primary-dark);
+    background: color-mix(in srgb, var(--primary) 15%, transparent);
+    border: 1px solid color-mix(in srgb, var(--primary) 40%, transparent);
+}
+
+[data-theme="dark"] .new-badge {
+    color: var(--primary);
+}
+
+.kobo-demo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 1rem;
+    box-shadow: 0 1.25rem 3.75rem var(--shadow);
+}
+
+.kobo-setup {
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-top: 0.3rem solid var(--primary);
+    border-radius: 1.25rem;
+    padding: 2rem;
+}
+
+.kobo-setup p {
+    color: var(--text-secondary);
+}
+
+.kobo-config {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 0.5rem;
+    padding: 1rem;
+    font-size: 0.85rem;
+    color: var(--text-primary);
+    white-space: pre-wrap;
+    word-break: break-all;
+}
+
+.kobo-config:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+.kobo-features {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-top: 3rem;
+}
+
+@media (min-width: 576px) {
+    .kobo-features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 992px) {
+    .kobo-features {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.kobo-features .feature-icon {
+    width: 3.125rem;
+    height: 3.125rem;
+    min-width: 3.125rem;
+    min-height: 3.125rem;
+    margin: 0;
+    border-radius: 0.75rem;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
 /* Developer Section */
 #developer {
     background: linear-gradient(135deg, #0d1117 0%, #161b22 100%);

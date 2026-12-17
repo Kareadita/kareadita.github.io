@@ -4,15 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kavita - Self-Hosted Digital Library</title>
-    <meta name="description" content="Kavita — a fast, self-hosted digital library for comics, manga, EPUB and PDF. Built-in readers, OPDS, Docker-ready, OIDC, AniList/MAL sync and rich metadata.">
-    <meta name="keywords" content="kavita, self-hosted digital library, comics, manga, epub and pdf reader, webtoon mode, opds support, docker ready, oidc support, send to kindle support, offline reading, anilist and mal integration, metadata support">
+    <meta name="description" content="Kavita is a fast, self-hosted digital library for comics, manga, EPUB and PDF. Built-in readers, Kobo Sync, OPDS, Docker-ready, OIDC, AniList/MAL sync and rich metadata.">
+    <meta name="keywords" content="kavita, self-hosted digital library, comics, manga, epub and pdf reader, webtoon mode, kobo sync, koreader sync, opds support, docker ready, oidc support, send to kindle support, offline reading, anilist and mal integration, metadata support">
     <link rel="canonical" href="https://www.kavitareader.com/">
     <meta name="robots" content="index, follow">
     <meta name="author" content="Kareadita">
     <!-- Open Graph -->
     <meta property="og:site_name" content="Kavita">
     <meta property="og:title" content="Kavita — Self-Hosted Digital Library">
-    <meta property="og:description" content="Kavita — a fast, self-hosted digital library for comics, manga, EPUB and PDF. Built-in readers, OPDS, Docker-ready, OIDC, AniList/MAL sync and rich metadata.">
+    <meta property="og:description" content="Kavita is a fast, self-hosted digital library for comics, manga, EPUB and PDF. Built-in readers, Kobo Sync, OPDS, Docker-ready, OIDC, AniList/MAL sync and rich metadata.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.kavitareader.com/">
     <meta property="og:image" content="https://www.kavitareader.com/assets/images/og-image.png">
@@ -22,7 +22,7 @@
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Kavita — Self-Hosted Digital Library">
-    <meta name="twitter:description" content="Kavita — a fast, self-hosted digital library for comics, manga, EPUB and PDF. Built-in readers, OPDS, Docker-ready, OIDC, AniList/MAL sync and rich metadata.">
+    <meta name="twitter:description" content="Kavita is a fast, self-hosted digital library for comics, manga, EPUB and PDF. Built-in readers, Kobo Sync, OPDS, Docker-ready, OIDC, AniList/MAL sync and rich metadata.">
     <meta name="twitter:image" content="https://www.kavitareader.com/assets/images/og-image.png">
     <link href="css/bootstrap/bootstrap.min.css" rel="stylesheet" blocking="render">
     <link rel="stylesheet" href="css/font-awesome/all.min.css" blocking="render">
@@ -93,7 +93,7 @@
                 <div class="col-lg-6 hero-content" data-parallax="0.2">
                     <h1>Ready to kick-start your next reading binge?</h1>
                     <p class="tagline">
-                        Lightning fast and privacy-friendly, Kavita is a self‑hosted digital library for EPUB, PDF, comics and manga — with built‑in readers (single, double page, and webtoon mode), OPDS, and rich metadata. Install and share your server in minutes.
+                        Lightning fast and privacy-friendly, Kavita is a self‑hosted digital library for EPUB, PDF, comics and manga, with built‑in readers (single, double page, and webtoon mode), Kobo Sync, OPDS, and rich metadata. Install and share your server in minutes.
                     </p>
                     <div class="d-flex gap-3 flex-wrap">
                         <a href="https://wiki.kavitareader.com/getting-started/#installation-methods" class="btn btn-primary-custom">
@@ -138,8 +138,8 @@
                 <div class="col-12 col-md-6 mb-5 mb-md-0">
                     <div class="stat-item">
                         <div class="stat-number">
-                            61+
-                            <!-- 61, As of 4/27/2026 -->
+                            62+
+                            <!-- 62, As of 12/16/2026 -->
                         </div>
                         <div class="stat-label">Feature Requests Delivered</div>
                     </div>
@@ -194,7 +194,7 @@
                             </div>
                             <h3>Annotation Support</h3>
                         </div>
-                        <p class="text-secondary">Highlight and leave notes, share annotations with users on your server, and export to Obsidian—all out of the box. Your thoughts and insights preserved across devices.</p>
+                        <p class="text-secondary">Highlight and leave notes, share annotations with users on your server, sync them both ways with your Kobo, and export to Obsidian, all out of the box. Your thoughts and insights preserved across devices.</p>
                     </div>
                 </div>
                 <div class="col-md-6 col-xl-4">
@@ -245,7 +245,7 @@
                     <div class="col-6 col-md-3">
                         <div class="extra-feature-card" role="article" aria-labelledby="feat-lists">
                             <div id="feat-lists" class="extra-feature-title">Reading Lists</div>
-                            <p class="extra-feature-desc">Create curated lists, share them with friends, and pin reading queues for later.</p>
+                            <p class="extra-feature-desc">Create curated lists and share them with friends or import one from the CBL Reading Lists repo and Kavita keeps it up to date.</p>
                         </div>
                     </div>
 
@@ -272,8 +272,8 @@
 
                     <div class="col-6 col-md-3">
                         <div class="extra-feature-card" role="article" aria-labelledby="feat-send">
-                            <div id="feat-send" class="extra-feature-title">Send to Device (Send to Kindle)</div>
-                            <p class="extra-feature-desc">One-click send to Kindle or other devices so you can read offline instantly.</p>
+                            <div id="feat-send" class="extra-feature-title">Read on Your Device</div>
+                            <p class="extra-feature-desc">One-click send to Kindle or email, plus Kobo Sync and KOReader progress sync out of the box.</p>
                         </div>
                     </div>
 
@@ -289,6 +289,84 @@
                             <div id="feat-restrict" class="extra-feature-title">Rating Restrictions</div>
                             <p class="extra-feature-desc">Restrict content visibility by rating with customizable age controls and policies.</p>
                         </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kobo Sync Section -->
+    <section id="kobo-sync" aria-labelledby="kobo-sync-title">
+        <div class="container">
+            <div class="text-center">
+                <span class="new-badge">New in v0.9.2</span>
+                <h2 id="kobo-sync-title" class="section-title">Kobo Sync</h2>
+                <p class="section-subtitle">Use Kavita as your Kobo's sync server. Your library, progress and highlights, right on your e-reader.</p>
+            </div>
+
+            <div class="row g-4 align-items-center">
+                <div class="col-12 col-lg-7">
+                    <picture class="kobo-demo">
+                        <source srcset="img/kobo/kobo-sync-poster.webp" media="(prefers-reduced-motion: reduce)">
+                        <img src="img/kobo/kobo-sync.webp" width="1280" height="720" loading="lazy" decoding="async" class="img-fluid"
+                             alt="Covers from a Kavita collection fly onto a simulated Kobo screen and appear on its Weekend Reads shelf">
+                    </picture>
+                </div>
+                <div class="col-12 col-lg-5">
+                    <div class="kobo-setup">
+                        <h3 class="h4">One line to set up</h3>
+                        <p>Copy your Kobo Sync url from Kavita and paste it into your Kobo's config file:</p>
+                        <pre class="kobo-config" tabindex="0" aria-label="Kobo config example"><code>[OneStoreServices]
+api_endpoint=https://kavita.example.com/kobo/&lt;AuthKey&gt;</code></pre>
+                        <p class="small">Put the original line back to stop syncing at any time.</p>
+                        <a href="https://wiki.kavitareader.com/guides/features/kobo-sync" target="_blank" rel="noopener noreferrer" class="btn btn-primary-custom">
+                            <i class="fas fa-book-open me-2" aria-hidden="true"></i>Set up Kobo Sync
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="kobo-features">
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-book" aria-hidden="true"></i></div>
+                    <div class="feature-content">
+                        <h5>Your library on your Kobo</h5>
+                        <p>EPUBs, PDFs and comics from the libraries, collections or reading lists you pick</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-sync-alt" aria-hidden="true"></i></div>
+                    <div class="feature-content">
+                        <h5>Progress syncs both ways</h5>
+                        <p>Read on your Kobo, pick up in Kavita, and back again</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-highlighter" aria-hidden="true"></i></div>
+                    <div class="feature-content">
+                        <h5>Highlights and notes</h5>
+                        <p>Annotations sync both ways between Kavita and your Kobo</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-images" aria-hidden="true"></i></div>
+                    <div class="feature-content">
+                        <h5>Comics and manga too</h5>
+                        <p>Converted for your Kobo's screen, with margins cropped and contrast fixed</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></div>
+                    <div class="feature-content">
+                        <h5>Your lists come along</h5>
+                        <p>Your collections and reading lists are waiting on your Kobo, plus an On Deck collection with your next chapter</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-star" aria-hidden="true"></i></div>
+                    <div class="feature-content">
+                        <h5>Reviews and ratings</h5>
+                        <p>Rate and review on your Kobo, saved in Kavita</p>
                     </div>
                 </div>
             </div>
